@@ -1,7 +1,7 @@
 
 # 555 LED Chaser
 
-![3d-render](https://cdn.hackclub.com/01a29724-d6e9-7fcc-9b34-538171b1b6bb/image.png)
+![3d-render](https://cdn.hackclub.com/01a2972a-ea5c-76b7-9289-deb3dcecc041/image.png)
 
 This is a 555 LED Chaser that flashes 10 LEDs in a sequence. It uses a 4017 IC to drive the LEDs and is fully custom made in KiCad. It also functions as an ornament to hang on your Christmas tree!
 
